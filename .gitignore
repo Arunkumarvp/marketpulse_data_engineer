@@ -1,0 +1,49 @@
+# Environment variables & secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Data lake artifacts & local data output (keep source code tracked)
+data/
+data-lake/**/*.json
+data-lake/**/*.parquet
+data-lake/**/*.csv
+data-lake/**/*.avro
+data-lake/**/*.orc
+tests/testapi/response.json
+
+# Rust
+target/
+**/*.rs.bk
+
+# dbt
+analytics/dbt/target/
+analytics/dbt/dbt_packages/
+analytics/dbt/logs/
+
+# Logs
+*.log
+logs/
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
