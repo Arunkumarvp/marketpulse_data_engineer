@@ -11,9 +11,9 @@ x-airflow-common: &airflow-common
     _AIRFLOW_WWW_USER_USERNAME: ${AIRFLOW_ADMIN_USERNAME:-admin}
     _AIRFLOW_WWW_USER_PASSWORD: ${AIRFLOW_ADMIN_PASSWORD:-admin}
   volumes:
-    - ../orchestration/dags:/opt/airflow/dags
+    - ../../orchestration/dags:/opt/airflow/dags
     - airflow-logs:/opt/airflow/logs
-    - ../orchestration/plugins:/opt/airflow/plugins
+    - ../../orchestration/plugins:/opt/airflow/plugins
   user: "${AIRFLOW_UID:-50000}:0"
 
 services:
